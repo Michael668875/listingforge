@@ -226,3 +226,7 @@ covers.jsonl
 igdb.env
 *.jsonl
 
+canon_titles.txt
+listing_titles.txt
+
+
