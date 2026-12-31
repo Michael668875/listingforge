@@ -32,7 +32,7 @@ def load_platforms():
     return platforms, abbs
 
 
-def detect_system(title, platforms, abbs):
+def detect_system(title, platforms, abbs): # This needs work. Probably don't need abbs and platform detection in one function.
 
     if not title:
         return None
